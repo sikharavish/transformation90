@@ -8,6 +8,8 @@ An AI-first, 90-day fitness and wellness tracker with editable plans, daily chec
 | --- | --- |
 | `web/` | Responsive tracker, server API, private database and optional Google Sheets bridge |
 | `agent/` | Python FastAPI service, domain model, local storage and agent orchestration |
+| `notebooks/` | Runnable Python notebook demonstrating check-ins, analytics and read-only agent proposals |
+| `pages/` | Public GitHub Pages project entrance; no personal tracker data |
 | `.github/workflows/` | Automated validation on commits and pull requests |
 
 ## Development workflow
@@ -31,6 +33,16 @@ npm run build
 ```
 
 For the Python agent, use Python 3.11 or later and follow [`agent/README.md`](agent/README.md).
+
+The starter notebook is [`notebooks/transformation90_agent_demo.ipynb`](notebooks/transformation90_agent_demo.ipynb). Install the agent package first with `python -m pip install -e agent`, then open the notebook from the repository root.
+
+## Published links
+
+- Project entrance: <https://sikharavish.github.io/transformation90/>
+- Source repository: <https://github.com/sikharavish/transformation90>
+- Authenticated tracker: <https://transformation90.alkalicinch32.chatgpt.site>
+
+The Pages entrance is intentionally static. It links to the authenticated tracker because GitHub Pages cannot execute the private API, database, photo storage or Google Sheets bridge.
 
 ## Privacy and extensibility
 
