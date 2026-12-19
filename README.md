@@ -38,7 +38,7 @@ The starter notebook is [`notebooks/transformation90_agent_demo.ipynb`](notebook
 
 ## Published links
 
-- Project entrance: <https://sikharavish.github.io/transformation90/>
+- Project entrance (available after GitHub Pages is enabled): <https://sikharavish.github.io/transformation90/>
 - Source repository: <https://github.com/sikharavish/transformation90>
 - Authenticated tracker: <https://transformation90.alkalicinch32.chatgpt.site>
 
